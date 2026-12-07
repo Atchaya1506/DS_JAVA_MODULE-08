@@ -66,11 +66,7 @@ To write a Java program that adds elements from an array into a TreeSet and disp
 
 ## Program:
 ```java
-/*
-Program that adds elements from an array into a TreeSet and displays the elements in sorted order.
-Developed by: ADHITHYA PERUMAL D
-RegisterNumber: 212222230007
-*/
+
 
 import java.util.*;
 
@@ -128,12 +124,6 @@ To write a Java program that fills the first 10 elements of an array with a cons
 
 ## Program:
 ```java
-/*
-Program to FILL the first 10 elements of an array with a constant value using the Arrays.fill() method.
-Developed by: ADHITHYA PERUMAL D
-RegisterNumber: 212222230007
-
-*/
 
 import java.util.*;
 
@@ -185,12 +175,7 @@ To implement a program that tracks the first unique (non-repeating) number in a 
 
 ## Program:
 ```java
-/*
-Program to tracks the first unique (non-repeating) number in a stream of integers using a LinkedHashMap.
-Developed by: ADHITHYA PERUMAL D
-RegisterNumber: 212222230007
 
-*/
 
 import java.util.*;
 
@@ -251,12 +236,7 @@ To write a Java program that checks whether a given value exists in a TreeMap.
 
 ## Program:
 ```java
-/*
-Program to checks whether a given value exists in a TreeMap.
-Developed by: ADHITHYA PERUMAL D
-RegisterNumber: 212222230007
 
-*/
 
 import java.util.*;
 
